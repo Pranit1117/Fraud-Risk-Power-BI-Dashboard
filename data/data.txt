@@ -49,12 +49,4 @@ To download the dataset:
 2. Download `creditcard.csv`.
 3. Place it inside the `data/` folder.
 
-## Typical Use Cases
 
-* Fraud detection modeling
-* Imbalanced classification problems
-* Anomaly detection
-* Financial risk analytics
-
-[1]: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud?utm_source=chatgpt.com "Credit Card Fraud Detection"
-[2]: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud/versions/1?utm_source=chatgpt.com "Credit Card Fraud Detection"
