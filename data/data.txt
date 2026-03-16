@@ -1,0 +1,60 @@
+# Dataset: Credit Card Fraud Detection
+
+## Source
+
+The dataset used in this project comes from the Kaggle dataset:
+
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+It contains anonymized credit card transactions used for fraud detection research.
+
+## Dataset Overview
+
+The dataset includes **284,807 transactions** that occurred over **two days in September 2013**.
+Out of these, **492 transactions are fraudulent**, making the dataset **highly imbalanced**. ([Kaggle][1])
+
+Fraudulent transactions represent only **0.172% of all transactions**, which reflects real-world financial fraud scenarios. ([Kaggle][2])
+
+## Features
+
+The dataset contains **30 columns**:
+
+* **V1 – V28**
+  Numerical features obtained using **Principal Component Analysis (PCA)** to protect sensitive customer information.
+
+* **Time**
+  Seconds elapsed between each transaction and the first transaction in the dataset.
+
+* **Amount**
+  The monetary value of the transaction.
+
+* **Class (Target Variable)**
+
+  * `0` → Legitimate transaction
+  * `1` → Fraudulent transaction
+
+## Notes
+
+* Original transaction details are not available due to **privacy and security reasons**.
+* PCA transformation was applied to anonymize the features.
+* The dataset is commonly used for **fraud detection, anomaly detection, and machine learning classification problems**.
+
+## File Not Included in Repository
+
+The full dataset is **not included in this repository** because it is large.
+
+To download the dataset:
+
+1. Visit the Kaggle dataset link above.
+2. Download `creditcard.csv`.
+3. Place it inside the `data/` folder.
+
+## Typical Use Cases
+
+* Fraud detection modeling
+* Imbalanced classification problems
+* Anomaly detection
+* Financial risk analytics
+
+[1]: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud?utm_source=chatgpt.com "Credit Card Fraud Detection"
+[2]: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud/versions/1?utm_source=chatgpt.com "Credit Card Fraud Detection"
